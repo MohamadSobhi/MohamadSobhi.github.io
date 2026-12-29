@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300"><defs>
+ <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6e5f4"/><stop offset="1" stop-color="#c1ccdf"/></linearGradient>
+ <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.25" fill="#204958" opacity=".18"/></pattern>
+ </defs><rect width="520" height="300" fill="url(#wash)"/><rect width="520" height="300" fill="url(#grid)"/><defs>
+<g id="vase"><path d="M-22-52C-74-72-60-9-33-2M22-52C74-72 60-9 33-2" stroke="#633947" stroke-width="7" fill="none"/>
+<path d="M-24-73H24L19-44Q63-27 37 19L13 52 21 65H-21L-13 52-37 19Q-63-27-19-44Z" fill="#dc8458"/>
+<path d="M-26-73H26M-20-47H20M-41-22H41M-41 7H41M-23 37H23M-20 62H20" fill="none" stroke="#683c46" stroke-width="6"/>
+<path d="M-44-13-33-1-22-13-11-1 0-13 11-1 22-13 33-1 44-13" fill="none" stroke="#fff2c3" stroke-width="5"/></g>
+</defs>
+<circle fill="#f7f2e7" cx="203" cy="128" r="107"/>
+<path d="M109 202H289V217H109ZM122 220H275V268H122Z" fill="#607391"/>
+<use href="#vase" transform="translate(198 131) scale(1.05)"/>
+<path d="M60 268H457" stroke="#606e89" stroke-width="3"/>
+<g transform="translate(341 149) rotate(9)">
+<rect x="-68" y="-120" width="136" height="240" rx="21" fill="#283854"/>
+<rect x="-60" y="-112" width="120" height="224" rx="16" fill="#f8f6f1"/>
+<path d="M-17-103H17" stroke="#283854" stroke-width="6" stroke-linecap="round"/>
+<use href="#vase" transform="translate(0 -10) scale(.71)"/>
+<path d="M-49-58V-73H-35M49-58V-73H35M-49 36V51H-35M49 36V51H35" stroke="#248786" fill="none" stroke-width="3"/>
+<path d="M-43 72H43M-43 85H22" stroke="#94a7bd" stroke-width="6" stroke-linecap="round"/>
+</g></svg>

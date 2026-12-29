@@ -1,48 +1,17 @@
-# Mohamad Sobhi
+# Mohamad Sobhi · Research portfolio
 
-A minimal personal homepage for Mohamad Sobhi, PhD Researcher at Arts et Métiers.
+[English](https://mohamadsobhi.github.io/) · [Français](https://mohamadsobhi.github.io/fr.html)
 
-**Homepage:** https://mohamadsobhi.github.io/
+This repository serves the English and French versions of my research portfolio from the root of `main` via GitHub Pages. No build step or runtime dependencies are needed.
 
-## Files
+## Updating the site
 
-- `index.html` — homepage content and project cards.
-- `style.css` — responsive styling using system fonts.
-- `README.md` — editing and publishing instructions.
+- Update both `index.html` and `fr.html`. Use matching IDs for sections and navigation. Each project is an article in the projects section, with a summary and an expandable description.
+- Artwork, fonts and the two public CVs are in `assets/`. The portrait follows my public GitHub avatar. Update the public PDFs separately from private application material.
+- `style.css` contains the responsive layout. `site.js` draws the header, handles mobile navigation and drives the illustrative motion playground. It uses synthetic paths and reads no experimental data.
+- The videos and slide thumbnails load from the separate [CSID presentation](https://github.com/MohamadSobhi/csid-2027-presentation) on GitHub Pages. The research results under `research/multijoint/` are separate from the homepage.
+- The Allison and DM Sans font subsets are served locally. See the accompanying SIL Open Font License files.
 
-No JavaScript, framework, external fonts, analytics, tracking, or build step.
+## Preview
 
-## Add a project
-
-Copy this block inside `<div class="projects">` in `index.html`, then replace its link, title, and description:
-
-```html
-<a class="project-card" href="https://example.com/your-project/">
-  <h3>Your project title</h3>
-  <p>A short description of your project.</p>
-</a>
-```
-
-## Preview locally
-
-Open `index.html` directly in a browser, or run:
-
-```sh
-python -m http.server 8000
-```
-
-Then open http://localhost:8000.
-
-## Publish updates
-
-GitHub Pages publishes from **main → /(root)** in repository Settings → Pages.
-
-Edit the files through GitHub and commit to `main`, or use Git:
-
-```sh
-git add index.html style.css README.md
-git commit -m "Update homepage"
-git push origin main
-```
-
-GitHub Pages redeploys automatically. This account homepage links to the existing CSID presentation without modifying its repository.
+Run `python3 -m http.server 8000` from the repository root and visit http://localhost:8000/. Check both languages, the project descriptions, the videos, the motion demo and the mobile menu before publishing.
