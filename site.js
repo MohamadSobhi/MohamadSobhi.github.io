@@ -20,14 +20,21 @@ function mark() {
   let selected = 0;
   sections.forEach((s,i) => {if (s.getBoundingClientRect().top <= Math.min(196, innerHeight*.29)) selected = i;});
   if (Math.ceil(scrollY + innerHeight) >= document.documentElement.scrollHeight-4) selected = links.length-1;
+  const media = ['cave','defence'].find(id => {
+    const rect = document.getElementById(id).getBoundingClientRect();
+    return location.hash === '#' + id && rect.top < innerHeight / 2 && rect.bottom > 90;
+  });
+  const hash = media ? '#' + media : (selected ? links[selected].hash : '');
+  if (lang.getAttribute('href') !== target + hash) lang.setAttribute('href', target + hash);
   if (current === selected) return;
   if (current >= 0) links[current].removeAttribute('aria-current');
   current = selected;
   links[current].setAttribute('aria-current','location');
-  lang.setAttribute('href',target + (current ? links[current].hash : ''));
+
 }
 window.addEventListener('scroll',mark,{passive:true});
 window.addEventListener('resize',mark);
+window.addEventListener('hashchange',mark);
 mark();
 
 // Two sampled surfaces. Keep the centre clear for the name and role.

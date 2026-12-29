@@ -84,6 +84,23 @@ video{width:100%;aspect-ratio:16/9;background:#112835;object-fit:contain;border-
 figcaption{gap:12px;justify-content:space-between;color:var(--ink);font-weight:570;margin-top:12px}
 figcaption a{gap:4px;font-size:14px;color:var(--teal)}
 .present{margin-top:18px}
+.project-media{display:flex;width:fit-content;margin-top:12px}
+.project-media .icon,.jump-video .icon{width:20px;height:20px}
+.featured{margin-bottom:32px;padding-bottom:30px;border-bottom:1px solid var(--rule)}
+.featured article{min-width:0}
+.featured video,.deck-preview{width:100%;height:auto;aspect-ratio:16/9;border-radius:15px;overflow:hidden}
+.deck-preview{display:block;position:relative;background:#311254;color:white;container-type:inline-size}
+.deck-preview img{height:100%;width:100%;object-fit:cover;transition:transform .35s ease}
+.deck-preview:hover img{transform:scale(1.025)}
+.cover-type{position:absolute;inset:0 auto 0 0;width:63%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-left:7%;background:linear-gradient(90deg,#280b49a3,transparent);color:white;line-height:1.24}
+.cover-type span{font-size:clamp(10px,2.7cqw,18px);font-weight:550;letter-spacing:.045em}
+.cover-type strong{color:inherit;font-size:clamp(18px,6.25cqw,42px);font-weight:700;letter-spacing:-.043em;line-height:1.07;margin:3.3cqw 0 2cqw}
+.cover-type small{font-size:clamp(11px,3.1cqw,20px);color:#e9def5;font-weight:450}
+.media-note{font-size:14px;color:var(--teal);font-weight:620;margin:18px 0 6px}
+.featured p{font-size:16px;line-height:1.6;margin:8px 0 2px}
+.featured .out{display:flex;align-items:center;width:fit-content;margin-top:10px}
+.featured .jump-video{font-size:14px;font-weight:540}
+@media(max-width:680px){.featured{gap:30px;margin-bottom:26px;padding-bottom:24px}.media-note{margin-top:13px}}
 .demo{background:linear-gradient(110deg,#e1f3ef,#f4f4e9);padding:36px 42px;display:grid;align-items:center;grid-template-columns:1fr 1.22fr;gap:7%;border-radius:22px}
 .demo p{margin:14px 0}
 small{font-size:14px;line-height:1.6;color:#4a636e;display:block}
