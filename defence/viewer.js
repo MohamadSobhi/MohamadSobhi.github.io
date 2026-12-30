@@ -8,8 +8,8 @@ let current = -1;
 
 if (new URLSearchParams(location.search).get('from') === 'fr') {
   byId('back').href = '../fr.html#defence';
-  byId('back').setAttribute('aria-label','Retour à la galerie de recherche');
-  byId('back').title = 'Galerie de recherche';
+  byId('back').setAttribute('aria-label','Retour à la rubrique Formation');
+  byId('back').title = 'Formation';
 }
 function fit() {
   const scale = Math.min(view.clientWidth / 1920, view.clientHeight / 1080);

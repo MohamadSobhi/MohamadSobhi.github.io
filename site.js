@@ -20,7 +20,7 @@ function mark() {
   let selected = 0;
   sections.forEach((s,i) => {if (s.getBoundingClientRect().top <= Math.min(196, innerHeight*.29)) selected = i;});
   if (Math.ceil(scrollY + innerHeight) >= document.documentElement.scrollHeight-4) selected = links.length-1;
-  const media = ['cave','defence'].find(id => {
+  const media = ['cave','multijoint','defence'].find(id => {
     const rect = document.getElementById(id).getBoundingClientRect();
     return location.hash === '#' + id && rect.top < innerHeight / 2 && rect.bottom > 90;
   });
